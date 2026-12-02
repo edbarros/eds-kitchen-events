@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-01T11:09:18Z",
+ "updated": "2026-12-02T11:09:25Z",
  "events": [
   {
    "id": "mansfield-fcm",
@@ -74,14 +74,14 @@
     "10-31"
    ],
    "tm": "Sat 9am-1pm",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 7,
    "fee": "Not published",
    "dn": "Unknown",
    "ap": "",
    "ct": "MidlothianDBA@Gmail.com, (972) 775-2270 (from an older listing)",
-   "nt": "Closest market to home. The season is listed through Oct 31, so there are four Saturdays left.",
+   "nt": "Closest market to home. The season is listed through Oct 31, so there are four Saturdays left. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Sponsored by the Midlothian Downtown Business Association. No fee, application or cottage rule found online."
   },
   {
@@ -98,14 +98,14 @@
     "10-31"
    ],
    "tm": "Sat 8am-12pm",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 22,
    "fee": "Not published",
    "dn": "Unknown",
    "ap": "https://ennistx.portal.opengov.com/categories/1073/record-types/6501",
    "ct": "ennisevent@ennistx.gov, 972-878-4748",
-   "nt": "One listing says 'no food booths'. That may mean prepared food only, so ask whether packaged cottage food is allowed. Oct 24 overlaps Autumn Daze downtown.",
+   "nt": "One listing says 'no food booths'. That may mean prepared food only, so ask whether packaged cottage food is allowed. Oct 24 overlaps Autumn Daze downtown. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Apply through the city's OpenGov portal. Guidelines are PDFs linked from the city page."
   },
   {
@@ -128,7 +128,7 @@
     "11-28"
    ],
    "tm": "Sat 9am-1pm",
-   "st": "open",
+   "st": "closed",
    "ck": "yes",
    "mi": 23,
    "fee": "$50 per 10x10 per day plus 3% processing (max $3)",
@@ -136,7 +136,7 @@
    "dn": "Season application is online",
    "ap": "https://www.downtownmesquitetx.com/p/explore/downtown-mesquite-farmer-market",
    "ct": "DowntownMesquiteFarmersMarket@gmail.com, 972-204-4938",
-   "nt": "Cottage foods are explicitly allowed (canned goods, spices, candy, baked goods). The pages never state a year or last date; the 2025 season ended Nov 29. Being a market vendor is also the likely way into Christmas on the Square (Dec 1). Nov 22 recheck: page lists Saturdays Apr-Nov with a vendor application form; no fees on page.",
+   "nt": "Cottage foods are explicitly allowed (canned goods, spices, candy, baked goods). The pages never state a year or last date; the 2025 season ended Nov 29. Being a market vendor is also the likely way into Christmas on the Square (Dec 1). Nov 22 recheck: page lists Saturdays Apr-Nov with a vendor application form; no fees on page. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Apply once for the season, request dates, then pay within 72 hours of each invoice to hold the date. Tables covered, items labeled with name and price."
   },
   {
@@ -164,7 +164,7 @@
    "dn": "Unknown",
    "ap": "https://fourseasonsmarkets.com/markets",
    "ct": "Four Seasons Markets, (281) 544-0287 (manager listed for all of their markets)",
-   "nt": "The city calls it year-round. Only Oct 10 is confirmed on the operator's page; the later Saturdays are the usual pattern.",
+   "nt": "The city calls it year-round. Only Oct 10 is confirmed on the operator's page; the later Saturdays are the usual pattern. Dec 2 recheck: unchanged.",
    "x": "Run by Four Seasons Markets for the city. The city lists baked goods and jams among artisan goods."
   },
   {
@@ -280,7 +280,7 @@
    "dn": "2027 applications open now (year-round, reviewed weekly, decision in about 2 weeks)",
    "ap": "https://dallasfarmersmarket.org/join-the-market/",
    "ct": "info@dallasfarmersmarket.org, (214) 664-9110",
-   "nt": "Oct 30 recheck: organizer page says 2027 applications are open now; $45 nonrefundable fee due before review. Ask whether nut butter fits an open category (baked goods listed as full). Cottage food unconfirmed, so score is capped. Nov 5 recheck: 2027 applications open year-round, $45 nonrefundable fee, no deadline. Nov 6 recheck: page updated Oct 29; 2027 applications open year-round, $45 fee, bakery/beverage etc. listed full. Nov 13 recheck: 2027 applications open, $45 fee, no deadline; cottage food not mentioned. Nov 14 recheck: unchanged; $45 nonrefundable application fee, no deadline, 2027 apps open. Nov 15 recheck: unchanged; 2027 apps open, $45 fee, no deadline, cottage food not mentioned. Nov 18 recheck: application fee $45 nonrefundable; baked goods, beverages full but can reapply; spices/jams/preserves open; food handler card and liability insurance required after approval. Nov 19 recheck: 2027 applications open, $45 fee, no deadline; baked goods and beverages full; food handler card and insurance after approval; unchanged. Nov 21 recheck: 2027 applications open, $45, no deadline; unchanged. Nov 22 recheck: 2027 applications open year-round, $45 nonrefundable fee, reviewed weekly; jams, pickles, spices, hot sauce categories listed; baked goods full; nut butter category not named, email info@dallasfarmersmarket.org. Nov 25 recheck: unchanged (2027 applications open, $45, baked goods full). Nov 26 recheck: 2027 applications open year-round, $45 non-refundable fee, many categories full (baked goods, jewelry, candles); no deadline. Nov 27 recheck: 2027 applications open year-round, $45 nonrefundable fee, page silent on cottage food (contact market). Dec 1 recheck: unchanged (2027 apps open, $45, categories full, cottage food not stated).",
+   "nt": "Oct 30 recheck: organizer page says 2027 applications are open now; $45 nonrefundable fee due before review. Ask whether nut butter fits an open category (baked goods listed as full). Cottage food unconfirmed, so score is capped. Nov 5 recheck: 2027 applications open year-round, $45 nonrefundable fee, no deadline. Nov 6 recheck: page updated Oct 29; 2027 applications open year-round, $45 fee, bakery/beverage etc. listed full. Nov 13 recheck: 2027 applications open, $45 fee, no deadline; cottage food not mentioned. Nov 14 recheck: unchanged; $45 nonrefundable application fee, no deadline, 2027 apps open. Nov 15 recheck: unchanged; 2027 apps open, $45 fee, no deadline, cottage food not mentioned. Nov 18 recheck: application fee $45 nonrefundable; baked goods, beverages full but can reapply; spices/jams/preserves open; food handler card and liability insurance required after approval. Nov 19 recheck: 2027 applications open, $45 fee, no deadline; baked goods and beverages full; food handler card and insurance after approval; unchanged. Nov 21 recheck: 2027 applications open, $45, no deadline; unchanged. Nov 22 recheck: 2027 applications open year-round, $45 nonrefundable fee, reviewed weekly; jams, pickles, spices, hot sauce categories listed; baked goods full; nut butter category not named, email info@dallasfarmersmarket.org. Nov 25 recheck: unchanged (2027 applications open, $45, baked goods full). Nov 26 recheck: 2027 applications open year-round, $45 non-refundable fee, many categories full (baked goods, jewelry, candles); no deadline. Nov 27 recheck: 2027 applications open year-round, $45 nonrefundable fee, page silent on cottage food (contact market). Dec 1 recheck: unchanged (2027 apps open, $45, categories full, cottage food not stated). Dec 2 recheck: unchanged.",
    "x": "Food handler card and general liability insurance are required after approval. Booth fees aren't public.",
    "rk": 38
   },
@@ -410,14 +410,14 @@
     "10-25"
    ],
    "tm": "Fri 5-10pm, Sat 10am-10pm, Sun 1-10pm",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 15,
    "fee": "Not posted",
    "dn": "Not posted. Registration form is open",
    "ap": "https://docs.google.com/forms/d/e/1FAIpQLScKQGTwgZrtwaAEp4fwSm2xMGPLWw5Pmk22lSNy_RReyuJREg/viewform",
    "ct": "mainstreetfest.com/contact",
-   "nt": "Biggest crowd of the fall within reach, but it is two weeks out and fees aren't published. Submit the form and call.",
+   "nt": "Biggest crowd of the fall within reach, but it is two weeks out and fees aren't published. Submit the form and call. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "About 30 vendor spots, about 35,000 expected. Categories: artisans, business expo, food and beverage."
   },
   {
@@ -475,7 +475,7 @@
     "10-25"
    ],
    "tm": "Sun 11am-6pm",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 15,
    "fee": "$85 (5x10), $125-$150 (10x10), $250 (10x20) per the FAQ; year unclear",
@@ -483,7 +483,7 @@
    "dn": "Apply per date",
    "ap": "https://bishopbazaar.com/applybazaar",
    "ct": "Via Eventeny",
-   "nt": "The homepage lists Sept 20, Oct 4 and Oct 25. No November or December 2026 dates were confirmed. Oct 23 recheck: second half of fall is Nov 15, Dec 6, Dec 20 (11am-6pm), but those applications ran Aug 5-Sep 9 (closed); first-half applications also closed with a waitlist. Nov 5 recheck: organizer page lists Nov 15, Dec 6, Dec 20 markets (Bishop Arts, 11am-6pm); fall part 2 application is on Eventeny (bishop-bazaar-fall-season-part-2-33245), open status not confirmed. Nov 6 recheck: Eventeny part 1 (id 48993) deadline Jul 2026, closed; part 2 status still unconfirmed. Nov 10 recheck: Eventeny part 1 (id 48993) deadline Jul 17, 2026 passed; part 2 open status still unconfirmed. 5x10 cottage booths $100. Nov 12 recheck: organizer page still shows Nov 15, Dec 6, Dec 20; second-half applications closed Sep 9, waitlist only. Nov 14 recheck: organizer page says Part 2 applications (Nov 15, Dec 6, Dec 20 dates) closed Sept 9; waitlist only. Nov 19 recheck: unchanged; second-half applications closed Sep 9, waitlist only. Nov 21 recheck: unchanged; second-half applications closed Sep 9, waitlist only. Nov 22 recheck: organizer page lists Nov 15, Dec 6 and Dec 20 (11am-6pm); second-half applications closed Sep 9, waitlist via Eventbrite/Eventeny; no fees or cottage food rules on page.",
+   "nt": "The homepage lists Sept 20, Oct 4 and Oct 25. No November or December 2026 dates were confirmed. Oct 23 recheck: second half of fall is Nov 15, Dec 6, Dec 20 (11am-6pm), but those applications ran Aug 5-Sep 9 (closed); first-half applications also closed with a waitlist. Nov 5 recheck: organizer page lists Nov 15, Dec 6, Dec 20 markets (Bishop Arts, 11am-6pm); fall part 2 application is on Eventeny (bishop-bazaar-fall-season-part-2-33245), open status not confirmed. Nov 6 recheck: Eventeny part 1 (id 48993) deadline Jul 2026, closed; part 2 status still unconfirmed. Nov 10 recheck: Eventeny part 1 (id 48993) deadline Jul 17, 2026 passed; part 2 open status still unconfirmed. 5x10 cottage booths $100. Nov 12 recheck: organizer page still shows Nov 15, Dec 6, Dec 20; second-half applications closed Sep 9, waitlist only. Nov 14 recheck: organizer page says Part 2 applications (Nov 15, Dec 6, Dec 20 dates) closed Sept 9; waitlist only. Nov 19 recheck: unchanged; second-half applications closed Sep 9, waitlist only. Nov 21 recheck: unchanged; second-half applications closed Sep 9, waitlist only. Nov 22 recheck: organizer page lists Nov 15, Dec 6 and Dec 20 (11am-6pm); second-half applications closed Sep 9, waitlist via Eventbrite/Eventeny; no fees or cottage food rules on page. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Apply per date on Eventeny. No electricity."
   },
   {
@@ -541,14 +541,14 @@
     "10-31"
    ],
    "tm": "Sat 8am-1pm (doors 7am)",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 14,
    "fee": "Not found",
    "dn": "Unknown",
    "ap": "https://www.eventbrite.com/e/5k-and-vendor-fair-tickets-1998517270956",
    "ct": "Eventbrite page",
-   "nt": "Eventbrite page (re-checked Oct 26): Sat Oct 31, 8am-1pm after the 5K, a vendor fair with local sellers. No vendor application or fee is posted. Only worth a message if you want a Halloween-day option in Mansfield.",
+   "nt": "Eventbrite page (re-checked Oct 26): Sat Oct 31, 8am-1pm after the 5K, a vendor fair with local sellers. No vendor application or fee is posted. Only worth a message if you want a Halloween-day option in Mansfield. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Only an Eventbrite attendee page was found."
   },
   {
@@ -564,14 +564,14 @@
     "11-08"
    ],
    "tm": "Fri 1-7pm, Sat-Sun 11am-7pm",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 12,
    "fee": "Not listed",
    "dn": "Unknown",
    "ap": "https://www.foodeesfest.com/lineup",
    "ct": "booking@foodeesfest.com, 877-909-3378",
-   "nt": "Traveling event. Ask whether packaged cottage food counts as a craft or a food vendor and what each costs. Oct 23 recheck: the site is now taking food vendor applications for the 2027 festival; nothing new for the 2026 stop.",
+   "nt": "Traveling event. Ask whether packaged cottage food counts as a craft or a food vendor and what each costs. Oct 23 recheck: the site is now taking food vendor applications for the 2027 festival; nothing new for the 2026 stop. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "40+ food trucks plus craft and artisan vendors. The application page talks about food vendors."
   },
   {
@@ -676,7 +676,7 @@
     "11-14"
    ],
    "tm": "Sat 9am-4pm",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 16,
    "fee": "Not found",
@@ -689,7 +689,7 @@
    "dn": "Unknown",
    "ap": "",
    "ct": "Via Mansfield ISD",
-   "nt": "Big show, hard to reach the organizer.",
+   "nt": "Big show, hard to reach the organizer. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "About 135 vendor spots and 4 food booths. The apply link only goes to the district page."
   },
   {
@@ -703,14 +703,14 @@
     "11-14"
    ],
    "tm": "Hours not found",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 20,
    "fee": "Not found",
    "dn": "Unknown",
    "ap": "https://www.eventbrite.com/e/fall-in-love-with-south-irving-community-market-tickets-2002396934133",
    "ct": "Eventbrite page",
-   "nt": "Low information.",
+   "nt": "Low information. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Details are on Eventbrite only."
   },
   {
@@ -724,14 +724,14 @@
     "11-15"
    ],
    "tm": "Sun 11am-4pm",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 18,
    "fee": "Not found",
    "dn": "Unknown",
    "ap": "",
    "ct": "Via listing",
-   "nt": "Same venue hosts an Indoor Holiday Vendor Market on Dec 13.",
+   "nt": "Same venue hosts an Indoor Holiday Vendor Market on Dec 13. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Indoor. Organizer isn't named on the listing."
   },
   {
@@ -748,7 +748,7 @@
     "11-22"
    ],
    "tm": "Thu 6-10pm, Fri 9:30am-9pm, Sat-Sun 10am-8pm",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 18,
    "fee": "$1,500 for a 10x10 (no corners). 10x15 $2,000; featured 10x10 $1,900; corner +$200. Non-profit, no cut of sales.",
@@ -763,7 +763,7 @@
    "dn": "Application is posted but the show is juried. Spots may be full, so call",
    "ap": "https://forms.gle/nf1rFpfaFoatc9FM8",
    "ct": "214-890-1999",
-   "nt": "Booth fee is far above every other show here: you need about 104 jars (about 70 buyers at 1.5 jars) just to cover it, and 4 days of staffing plus 100 to 250 jars of product by Nov 19. Test Tyler and Cleburne first and revisit for 2027.",
+   "nt": "Booth fee is far above every other show here: you need about 104 jars (about 70 buyers at 1.5 jars) just to cover it, and 4 days of staffing plus 100 to 250 jars of product by Nov 19. Test Tyler and Cleburne first and revisit for 2027. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Juried, about 180 spots, about 11,000 attendance. Food booths 'tba'."
   },
   {
@@ -781,14 +781,14 @@
     "12-23"
    ],
    "tm": "Daily 11am-8pm",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 18,
    "fee": "Not posted",
    "dn": "Unknown",
    "ap": "https://txchristkindlmarket.com/vendors/",
    "ct": "info@txchristkindlmarket.com",
-   "nt": "Runs Nov 20 to Dec 23. The 2026 food list already has roasted nuts, honey and cookie vendors, so pitch what's different about small-batch macadamia butter. Nov 5 recheck: vendor page still shows only 2025 dates; no 2026 details. Nov 12 recheck: vendor page still shows 2025 dates, no fee or deadline; contact info@txchristkindlmarket.com. Nov 13 recheck: page still lists 2025 dates (Nov 20-Dec 23); no fee or deadline; use the vendor interest form. Nov 14 recheck: vendor page still shows 2025 dates (Nov 20-22, Nov 27-Dec 23, 2025); no fee, deadline or 2026 info; contact info@txchristkindlmarket.com. Nov 15 recheck: page still shows only 2025 dates; links a vendor interest form; no 2026 details. Nov 18 recheck: vendor page still shows 2025 dates; vendor interest form at txchristkindlmarket.com/vendor-interest-form/; no 2026 application info. Nov 19 recheck: vendor page lists no fee, deadline or food rules and its dates still read 2025; use the vendor interest form or info@txchristkindlmarket.com. Nov 21 recheck: vendor page still shows 2025 dates, no 2026 fee/deadline; unchanged. Nov 22 recheck: vendor page still shows 2025 dates; no 2026 fee/deadline.",
+   "nt": "Runs Nov 20 to Dec 23. The 2026 food list already has roasted nuts, honey and cookie vendors, so pitch what's different about small-batch macadamia butter. Nov 5 recheck: vendor page still shows only 2025 dates; no 2026 details. Nov 12 recheck: vendor page still shows 2025 dates, no fee or deadline; contact info@txchristkindlmarket.com. Nov 13 recheck: page still lists 2025 dates (Nov 20-Dec 23); no fee or deadline; use the vendor interest form. Nov 14 recheck: vendor page still shows 2025 dates (Nov 20-22, Nov 27-Dec 23, 2025); no fee, deadline or 2026 info; contact info@txchristkindlmarket.com. Nov 15 recheck: page still shows only 2025 dates; links a vendor interest form; no 2026 details. Nov 18 recheck: vendor page still shows 2025 dates; vendor interest form at txchristkindlmarket.com/vendor-interest-form/; no 2026 application info. Nov 19 recheck: vendor page lists no fee, deadline or food rules and its dates still read 2025; use the vendor interest form or info@txchristkindlmarket.com. Nov 21 recheck: vendor page still shows 2025 dates, no 2026 fee/deadline; unchanged. Nov 22 recheck: vendor page still shows 2025 dates; no 2026 fee/deadline. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Vendor interest form asks for a product description and at least two photos."
   },
   {
@@ -825,14 +825,14 @@
     "11-22"
    ],
    "tm": "Sun 11am-5pm",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 18,
    "fee": "Not visible",
    "dn": "Unknown",
    "ap": "https://www.eventbrite.com/e/the-boho-market-at-klyde-warren-park-tickets-1983884749691",
    "ct": "Via Eventbrite",
-   "nt": "Dates conflict between sources.",
+   "nt": "Dates conflict between sources. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "One source lists Dec 5-6 instead of Nov 22."
   },
   {
@@ -897,14 +897,14 @@
     "12-01"
    ],
    "tm": "Tue 5-8pm",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 23,
    "fee": "Not found",
    "dn": "Unknown",
    "ap": "https://www.texasmonthly.com/event/downtown-mesquite-christmas-on-the-square/",
    "ct": "downtown@cityofmesquite.com, 972-204-4938",
-   "nt": "Being a Mesquite market vendor is the likely way in. Unconfirmed.",
+   "nt": "Being a Mesquite market vendor is the likely way in. Unconfirmed. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "A holiday gift market that uses vendors from the Downtown Mesquite Market."
   },
   {
@@ -1002,7 +1002,7 @@
    "dn": "Oct 15",
    "ap": "https://docs.google.com/forms/d/12GvoRyS354dkDgUS1cJlfwWByMDLyC1se2fyqEd9-4c/edit",
    "ct": "Haley Woods, hwoods@amig.com, 817-600-7442",
-   "nt": "Just outside the 30-mile circle (about 32 miles straight-line). Same day as Traders Village and Mesquite Christmas in the Park.",
+   "nt": "Just outside the 30-mile circle (about 32 miles straight-line). Same day as Traders Village and Mesquite Christmas in the Park. Dec 2 recheck: form still open; Dec 5, 10am-4pm, $50 per 10x10 booth, 50+ vendors; deadline Oct 15 on file is past, text 817-600-7442 to confirm a spot.",
    "x": "Outdoor food truck slot $50."
   },
   {
@@ -1024,7 +1024,7 @@
    "dn": "Year-round, no deadline listed",
    "ap": "https://cityofmesquite.com/4088/Special-Event-Food-Vendor-Registration",
    "ct": "Mesquite Parks and Recreation, 972-216-6424",
-   "nt": "City food-vendor page (Oct 23) lists Christmas in the Park Dec 5 and 6, applications taken year-round, vendor fee amount not stated, invitation depends on setup and menu. Registration does not guarantee a spot. Food roster only; artisan application unknown. Nov 18 recheck: Christmas in the Park Dec 5-6; city accepts applications Jan-Dec, no fee posted, call 972-216-6424; registering does not guarantee a spot. Nov 22 recheck: Christmas in the Park Dec 5-6 unchanged; no fee posted.",
+   "nt": "City food-vendor page (Oct 23) lists Christmas in the Park Dec 5 and 6, applications taken year-round, vendor fee amount not stated, invitation depends on setup and menu. Registration does not guarantee a spot. Food roster only; artisan application unknown. Nov 18 recheck: Christmas in the Park Dec 5-6; city accepts applications Jan-Dec, no fee posted, call 972-216-6424; registering does not guarantee a spot. Nov 22 recheck: Christmas in the Park Dec 5-6 unchanged; no fee posted. Dec 2 recheck: Dec 5-6 unchanged; applications Jan-Dec, no fee posted.",
    "x": "The city page covers a food-vendor roster only; the artisan application is unknown. The page doesn't name the year."
   },
   {
@@ -1463,7 +1463,7 @@
     "11-01"
    ],
    "tm": "Fri-Sun",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 85,
    "fee": "Only in the vendor portal. 33% deposit, 33% at 90 days, 33% at 60 days out.",
@@ -1477,7 +1477,7 @@
    "dn": "No deadline. Returning vendors have first right; ask for the cancellation list",
    "ap": "https://homefortheholidaysgiftmarket.com/become-a-merchant",
    "ct": "HomeForTheHolidaysGiftMarket@yahoo.com",
-   "nt": "Likely full. Their stated policy is to limit product categories and spread out vendors of the same category, which is what you want. Specialty foods is a listed category.",
+   "nt": "Likely full. Their stated policy is to limit product categories and spread out vendors of the same category, which is what you want. Specialty foods is a listed category. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Same series as the Waxahachie Hollydays Market (Oct 9-11) and Plano (Oct 16-18). Katy Nov 20-22, Humble Dec 4-5 and Rosenberg Dec 4-6 are later stops."
   },
   {
@@ -1493,7 +1493,7 @@
     "11-22"
    ],
    "tm": "Fri 10am-4pm early buy, Sat 10am-4pm, Sun 10am-3pm",
-   "st": "check",
+   "st": "closed",
    "ck": "yes",
    "mi": 65,
    "fee": "Check the franchise owner's page",
@@ -1506,7 +1506,7 @@
    "dn": "Unknown",
    "ap": "https://vintagemarketdays.com/market/dallas-mckinney",
    "ct": "Via the show page",
-   "nt": "Consumable vendors are invited and only 3 food booths are listed, so competition looks light. Ask the owner for current availability and price. Oct 26 recheck: venue Myers Park & Event Center, McKinney, Nov 20-22; vendor details are on the show's /vendor.php page, not the main page. Nov 19 recheck: Nov 20-22 Myers Park McKinney; vendor status and fees not on page; too soon to apply.",
+   "nt": "Consumable vendors are invited and only 3 food booths are listed, so competition looks light. Ask the owner for current availability and price. Oct 26 recheck: venue Myers Park & Event Center, McKinney, Nov 20-22; vendor details are on the show's /vendor.php page, not the main page. Nov 19 recheck: Nov 20-22 Myers Park McKinney; vendor status and fees not on page; too soon to apply. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Franchise show with 'upscale vintage, handmade and consumables'. The East Texas edition is in Tyler Nov 6-8 (about 110 mi)."
   },
   {
@@ -1521,7 +1521,7 @@
     "11-29"
    ],
    "tm": "Sat-Sun",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 50,
    "fee": "Not public (member-only listing)",
@@ -1534,7 +1534,7 @@
    "dn": "Unknown",
    "ap": "https://www.fairsandfestivals.net/events/details/2026-christmas-in-grapevine-craft-show",
    "ct": "Via the listing",
-   "nt": "Weekend after Thanksgiving in a tourist-heavy town. Find the organizer before paying anyone. Nov 20 recheck: listing unchanged ($5 admission, Nov 28-29); fees and deadline still member-only.",
+   "nt": "Weekend after Thanksgiving in a tourist-heavy town. Find the organizer before paying anyone. Nov 20 recheck: listing unchanged ($5 admission, Nov 28-29); fees and deadline still member-only. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Organizer not identified on the listing."
   },
   {
@@ -1551,7 +1551,7 @@
     "11-15"
    ],
    "tm": "Thu-Sun",
-   "st": "next",
+   "st": "closed",
    "ck": "yes",
    "mi": 50,
    "fee": "Not published",
@@ -1565,7 +1565,7 @@
    "dn": "Probably closed for 2026. Apply for 2027",
    "ap": "https://www.jlcollincounty.org/fundraisers/ntw/",
    "ct": "Via the JLCC site",
-   "nt": "Go as a shopper this year, count the food booths and see what sells, then apply next spring. 2026 admission is not posted; past years were $12 to $15.",
+   "nt": "Go as a shopper this year, count the food booths and see what sells, then apply next spring. 2026 admission is not posted; past years were $12 to $15. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Junior League of Collin County fundraiser. Juried; the jury usually runs spring and summer."
   },
   {
@@ -1582,7 +1582,7 @@
     "11-22"
    ],
    "tm": "Thu-Sun",
-   "st": "next",
+   "st": "closed",
    "ck": "ask",
    "mi": 190,
    "fee": "Not published",
@@ -1597,7 +1597,7 @@
    "dn": "Closed for 2026. Contact the Junior League of Austin about 2027",
    "ap": "https://www.jlaustin.org/?p=16914",
    "ct": "Via the JLA site",
-   "nt": "Highest-priced gate on the list and a big crowd, but curated and 190 miles away. A 2027 goal, not this year.",
+   "nt": "Highest-priced gate on the list and a big crowd, but curated and 190 miles away. A 2027 goal, not this year. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Curated and closed for 2026."
   },
   {
@@ -1702,7 +1702,7 @@
     "10-25"
    ],
    "tm": "Sat-Sun",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 30,
    "fee": "Not found",
@@ -1715,7 +1715,7 @@
    "dn": "Unknown",
    "ap": "https://dfwcrafts.com/events/",
    "ct": "Via DFW Crafts",
-   "nt": "Cheap-entry school-style show for a low-cost test. Nov 13 recheck: dfwcrafts calendar lists no vendor info for new DFW events; Funky Finds (Nov 21-22) and Pretty Little Holiday Market (Fort Worth Stockyards, Nov 29) say they want vendors, unvetted.",
+   "nt": "Cheap-entry school-style show for a low-cost test. Nov 13 recheck: dfwcrafts calendar lists no vendor info for new DFW events; Funky Finds (Nov 21-22) and Pretty Little Holiday Market (Fort Worth Stockyards, Nov 29) say they want vendors, unvetted. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Saturday overlaps your Tyler event (4 to 8 PM). Sunday works."
   },
   {
@@ -1752,7 +1752,7 @@
     "11-14"
    ],
    "tm": "Early evening, start time TBA",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 165,
    "fee": "No vendor information posted",
@@ -1764,7 +1764,7 @@
    "dn": "Details announced closer to the date",
    "ap": "https://www.huttotx.gov/866/Hutto-150th-Celebration",
    "ct": "City of Hutto",
-   "nt": "I found no event called Hutto Founders Day. This is the closest big Hutto event. Same day as Cleburne Expo and Summit.",
+   "nt": "I found no event called Hutto Founders Day. This is the closest big Hutto event. Same day as Cleburne Expo and Summit. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Hutto also has Olde Tyme Days (free), a Holiday Market in December and a Hippo Claus Crawl (listed $20)."
   },
   {
@@ -1869,7 +1869,7 @@
     "11-28"
    ],
    "tm": "Not posted",
-   "st": "check",
+   "st": "closed",
    "ck": "ask",
    "mi": 38,
    "fee": "$40 (maker/artisan or prepared food, 10x10)",
@@ -1878,7 +1878,7 @@
    "dn": "Nov 21",
    "ap": "https://forms.cloud.microsoft/r/BPp4prnZYX",
    "ct": "See application form",
-   "nt": "New. Listing on TheCraftMap (unclaimed, fees read from the organizer application Oct 22) shows Nov 28, 50 vendor spots, $40 maker or prepared food booth, deadline Nov 21. Organizer not named and cottage food rules not stated, so score is capped. Mileage is an estimate. Ask whether jarred nut butter qualifies.",
+   "nt": "New. Listing on TheCraftMap (unclaimed, fees read from the organizer application Oct 22) shows Nov 28, 50 vendor spots, $40 maker or prepared food booth, deadline Nov 21. Organizer not named and cottage food rules not stated, so score is capped. Mileage is an estimate. Ask whether jarred nut butter qualifies. Dec 2 recheck: all listed dates have passed; closed.",
    "x": "Boutique $50, food truck $20.",
    "rk": 33
   },
@@ -1926,7 +1926,7 @@
    "dn": "Application deadline Dec 1, 2026; 50 booths",
    "ap": "https://forms.gle/Dih1iJn2c4AiE2Nh6",
    "ct": "See dfwcrafts.com/event/a-christmas-market",
-   "nt": "New (Nov 6). Via thecraftmap listing: church-hosted, 50 vendor spots. Cottage food rules and attendance not listed; mileage is an estimate. Ask whether packaged nut butter is allowed. Nov 21 recheck: TheCraftMap still shows Dec 5, $60 8x6 booth, $10 electricity, 50 spots, deadline Dec 1; cottage food not stated. Nov 25 recheck: Google form still open, $60 6x8 booth, $10 electricity, Dec 5 10am-3pm; form states no deadline (listing says Dec 1); cottage food still not stated. Nov 26: search listing still shows Dec 1 deadline, $60 booth; cottage food not stated. Nov 27 recheck: Dec 5 10am-3pm, $60 per 6x8 booth ($10 electric), pay on approval; page lists no deadline or cottage-food rule (vendors handle own permits); search listing says Dec 1 deadline.",
+   "nt": "New (Nov 6). Via thecraftmap listing: church-hosted, 50 vendor spots. Cottage food rules and attendance not listed; mileage is an estimate. Ask whether packaged nut butter is allowed. Nov 21 recheck: TheCraftMap still shows Dec 5, $60 8x6 booth, $10 electricity, 50 spots, deadline Dec 1; cottage food not stated. Nov 25 recheck: Google form still open, $60 6x8 booth, $10 electricity, Dec 5 10am-3pm; form states no deadline (listing says Dec 1); cottage food still not stated. Nov 26: search listing still shows Dec 1 deadline, $60 booth; cottage food not stated. Nov 27 recheck: Dec 5 10am-3pm, $60 per 6x8 booth ($10 electric), pay on approval; page lists no deadline or cottage-food rule (vendors handle own permits); search listing says Dec 1 deadline. Dec 2 recheck: listed Dec 1 deadline has passed; Dec 5 event still on, call to ask about a late spot.",
    "x": "",
    "rk": 35
   },
