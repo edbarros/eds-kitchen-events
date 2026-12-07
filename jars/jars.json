@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16T14:49:08Z",
+ "updated": "2026-12-07T14:49:01Z",
  "currentPrice": 0.97,
  "best": {
   "rank": 1,
@@ -8,13 +8,9 @@
   "jars": 48,
   "deliveredTotal": 74.91,
   "deliveredPerJar": 1.561,
-  "shipping": 10.0,
-  "tax": 4.95,
-  "membership": "None (free shipping only with WebstaurantPlus)",
-  "stock": "Quick Shipping, usually ships in 1 business day",
   "url": "https://www.webstaurantstore.com/ball-60000zfp-8-oz-half-pint-regular-mouth-glass-canning-jar-with-silver-metal-lid-and-band-case/52760000.html",
   "verified": true,
-  "notes": "Item price confirmed live this run. Shipping ($10) and 8.25% tax are estimates; not confirmed. Costs more than $0.97 Walmart."
+  "notes": "Case price $15.99, lots-of-4 $14.99/case confirmed live this run; shipping ($10) and 8.25% tax are estimates (not confirmed at checkout). Page says usually ships in 1 business day. Costs more than Walmart's $0.97."
  },
  "options": [
   {
@@ -30,7 +26,7 @@
    "stock": "Quick Shipping, usually ships in 1 business day",
    "url": "https://www.webstaurantstore.com/ball-60000zfp-8-oz-half-pint-regular-mouth-glass-canning-jar-with-silver-metal-lid-and-band-case/52760000.html",
    "verified": true,
-   "notes": "Item price confirmed live this run. Shipping ($10) and 8.25% tax are estimates; not confirmed. Costs more than $0.97 Walmart."
+   "notes": "Case price $15.99, lots-of-4 $14.99/case confirmed live this run; shipping ($10) and 8.25% tax are estimates (not confirmed at checkout). Page says usually ships in 1 business day. Costs more than Walmart's $0.97."
   },
   {
    "rank": 2,
@@ -45,7 +41,7 @@
    "stock": "Unknown; out of stock at last snapshot (warehouse only)",
    "url": "https://app.warehouserunner.com/costco/421140-ball-half-pint-jars-with-lids-12-count",
    "verified": false,
-   "notes": "Unverified: $8.99 price-tracker snapshot from June 2025; live page not checked. Tax estimated. Worth checking in warehouse."
+   "notes": "Unverified: carried from 2026-11-16 report; not confirmed on live page this run (bot-blocked or unavailable). Unverified: $8.99 price-tracker snapshot from June 2025; live page not checked. Tax estimated. Worth checking in warehouse."
   },
   {
    "rank": 3,
@@ -60,7 +56,7 @@
    "stock": "Unknown",
    "url": "https://www.heb.com/product-detail/ball-regular-mouth-12-pk-half-pint-mason-jars-lids/30015",
    "verified": false,
-   "notes": "Unverified: $10.79 from search snippet; delivery fee to 75154 unknown (excluded)."
+   "notes": "Unverified: carried from 2026-11-16 report; not confirmed on live page this run (bot-blocked or unavailable). Unverified: $10.79 from search snippet; delivery fee to 75154 unknown (excluded)."
   },
   {
    "rank": 4,
@@ -75,7 +71,7 @@
    "stock": "Unknown",
    "url": "https://www.walmart.com/ip/14234954",
    "verified": false,
-   "notes": "Unverified: search snippet price; Walmart page blocked by bot check this run."
+   "notes": "Unverified: carried from 2026-11-16 report; not confirmed on live page this run (bot-blocked or unavailable). Unverified: search snippet price; Walmart page blocked by bot check this run."
   },
   {
    "rank": 5,
@@ -90,7 +86,7 @@
    "stock": "Unknown",
    "url": "https://www.amazon.com/dp/B0FLZ76MPY",
    "verified": false,
-   "notes": "Unverified: $11.99 per 12-pack from undated Slickdeals post (March 2026 deal); Amazon page returned 503."
+   "notes": "Unverified: carried from 2026-11-16 report; not confirmed on live page this run (bot-blocked or unavailable). Unverified: $11.99 per 12-pack from undated Slickdeals post (March 2026 deal); Amazon page returned 503."
   },
   {
    "rank": 6,
@@ -105,10 +101,25 @@
    "stock": "Unknown",
    "url": "https://www.farmandfleet.com/products/292261",
    "verified": false,
-   "notes": "Unverified: $11.99 search snippet; page blocked. Shipping to TX unknown; may be store pickup only."
+   "notes": "Unverified: carried from 2026-11-16 report; not confirmed on live page this run (bot-blocked or unavailable). Unverified: $11.99 search snippet; page blocked. Shipping to TX unknown; may be store pickup only."
+  },
+  {
+   "seller": "Uline",
+   "pack": "Ball Regular Mouth Half Pint 8 oz, S-17490, 3+ cases @ $1.70/jar (case size not stated; assumed 12)",
+   "jars": 36,
+   "deliveredTotal": 73.2,
+   "deliveredPerJar": 2.033,
+   "shipping": 12.0,
+   "tax": 0.0,
+   "membership": "None",
+   "stock": "Not stated on page",
+   "url": "https://www.uline.com/BL_8192/Ball-Glass-Canning-Jars",
+   "verified": false,
+   "notes": "Per-jar price seen on live page this run but stock, case size, shipping unconfirmed; shipping $12 and tax $0 are guesses.",
+   "rank": 7
   }
  ],
- "recommendation": "No confirmed option beats $0.97 per jar this week. Keep buying Ball 12-packs at Walmart. Only lead under $0.85 is Costco ($0.81, unverified June 2025 snapshot); check it in the warehouse before relying on it.",
+ "recommendation": "No confirmed option beats Walmart's $0.97/jar. Only live-confirmed option is WebstaurantStore 48 jars at about $1.56 delivered per jar; keep buying Walmart 12-packs. Cheaper prices (Costco ~$0.81, H-E-B ~$0.97) could not be confirmed this run.",
  "savingsPer100Jars": 0,
- "previousBestPerJar": 0.811
+ "previousBestPerJar": 1.561
 }
