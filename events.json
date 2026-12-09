@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-08T11:08:08Z",
+ "updated": "2026-12-09T11:08:01Z",
  "events": [
   {
    "id": "mansfield-fcm",
@@ -57,7 +57,7 @@
    "dn": "Rolling. No deadline listed",
    "ap": "https://www.gptx.org/About-Grand-Prairie/Downtown-Grand-Prairie/Farmers-Market/Become-a-Vendor",
    "ct": "farmersmarket@gptx.org, 972-237-4798",
-   "nt": "Only food covered by the Texas Cottage Food law may be sold. The city's food-vendor steps mention a health permit application; ask whether a registered cottage vendor needs it. Closed Thanksgiving weekend. Season runs to Dec 12. Nov 15 recheck: page gives no fee/dates/deadline; contact farmersmarket@gptx.org, 972-237-4798; food vendors submit an interest questionnaire. Nov 21 recheck: page gives no fees or season; contact farmersmarket@gptx.org, 972-237-4798. Nov 22 recheck: page says apply via crafts/gift form plus food questionnaire; no dates or fees on page; call 972-237-4798. Dec 6 recheck: page lists no fee/deadline; food vendors submit interest questionnaire; contact 972-237-4798. Dec 7 recheck: page unchanged (forms by vendor type; food vendors submit questionnaire). Dec 8 recheck: unchanged; no fee/deadline on page, food vendors submit questionnaire.",
+   "nt": "Only food covered by the Texas Cottage Food law may be sold. The city's food-vendor steps mention a health permit application; ask whether a registered cottage vendor needs it. Closed Thanksgiving weekend. Season runs to Dec 12. Nov 15 recheck: page gives no fee/dates/deadline; contact farmersmarket@gptx.org, 972-237-4798; food vendors submit an interest questionnaire. Nov 21 recheck: page gives no fees or season; contact farmersmarket@gptx.org, 972-237-4798. Nov 22 recheck: page says apply via crafts/gift form plus food questionnaire; no dates or fees on page; call 972-237-4798. Dec 6 recheck: page lists no fee/deadline; food vendors submit interest questionnaire; contact 972-237-4798. Dec 7 recheck: page unchanged (forms by vendor type; food vendors submit questionnaire). Dec 8 recheck: unchanged; no fee/deadline on page, food vendors submit questionnaire. Dec 9 recheck: vendor page unchanged (no fees/dates/deadline; food questionnaire; 972-237-4798). A search snippet suggested applications closed for the year, next season Feb; unconfirmed on the page.",
    "x": "Tent legs weighted 25 lb per corner. A product sample may be requested. Older 2023 rules said no fee, so confirm the $10."
   },
   {
@@ -166,7 +166,7 @@
    "dn": "Unknown",
    "ap": "https://fourseasonsmarkets.com/markets",
    "ct": "Four Seasons Markets, (281) 544-0287 (manager listed for all of their markets)",
-   "nt": "The city calls it year-round. Only Oct 10 is confirmed on the operator's page; the later Saturdays are the usual pattern. Dec 2 recheck: unchanged. Dec 3 recheck: operator page now lists Dec 5, Sat 10am-2pm, 300 W Front St; no fee posted. Dec 6 recheck: operator page lists only Dec 12 (Sat 10am-2pm); no fee posted. Dec 7 recheck: market page lists Dec 12 with no year, footer 2024; fee/application not listed; call manager 281-544-0287. Dec 8 recheck: page lists only Dec 12, 10am-2pm, 300 W Front St; no fee or application posted.",
+   "nt": "The city calls it year-round. Only Oct 10 is confirmed on the operator's page; the later Saturdays are the usual pattern. Dec 2 recheck: unchanged. Dec 3 recheck: operator page now lists Dec 5, Sat 10am-2pm, 300 W Front St; no fee posted. Dec 6 recheck: operator page lists only Dec 12 (Sat 10am-2pm); no fee posted. Dec 7 recheck: market page lists Dec 12 with no year, footer 2024; fee/application not listed; call manager 281-544-0287. Dec 8 recheck: page lists only Dec 12, 10am-2pm, 300 W Front St; no fee or application posted. Dec 9 recheck: page still lists only Dec 12, 10am-2pm, 300 W Front St; no fee or application.",
    "x": "Run by Four Seasons Markets for the city. The city lists baked goods and jams among artisan goods."
   },
   {
@@ -282,7 +282,7 @@
    "dn": "2027 applications open now (year-round, reviewed weekly, decision in about 2 weeks)",
    "ap": "https://dallasfarmersmarket.org/join-the-market/",
    "ct": "info@dallasfarmersmarket.org, (214) 664-9110",
-   "nt": "Oct 30 recheck: organizer page says 2027 applications are open now; $45 nonrefundable fee due before review. Ask whether nut butter fits an open category (baked goods listed as full). Cottage food unconfirmed, so score is capped. Nov 5 recheck: 2027 applications open year-round, $45 nonrefundable fee, no deadline. Nov 6 recheck: page updated Oct 29; 2027 applications open year-round, $45 fee, bakery/beverage etc. listed full. Nov 13 recheck: 2027 applications open, $45 fee, no deadline; cottage food not mentioned. Nov 14 recheck: unchanged; $45 nonrefundable application fee, no deadline, 2027 apps open. Nov 15 recheck: unchanged; 2027 apps open, $45 fee, no deadline, cottage food not mentioned. Nov 18 recheck: application fee $45 nonrefundable; baked goods, beverages full but can reapply; spices/jams/preserves open; food handler card and liability insurance required after approval. Nov 19 recheck: 2027 applications open, $45 fee, no deadline; baked goods and beverages full; food handler card and insurance after approval; unchanged. Nov 21 recheck: 2027 applications open, $45, no deadline; unchanged. Nov 22 recheck: 2027 applications open year-round, $45 nonrefundable fee, reviewed weekly; jams, pickles, spices, hot sauce categories listed; baked goods full; nut butter category not named, email info@dallasfarmersmarket.org. Nov 25 recheck: unchanged (2027 applications open, $45, baked goods full). Nov 26 recheck: 2027 applications open year-round, $45 non-refundable fee, many categories full (baked goods, jewelry, candles); no deadline. Nov 27 recheck: 2027 applications open year-round, $45 nonrefundable fee, page silent on cottage food (contact market). Dec 1 recheck: unchanged (2027 apps open, $45, categories full, cottage food not stated). Dec 2 recheck: unchanged. Dec 3 recheck: unchanged. Dec 6 recheck: unchanged. Dec 7 recheck: 2027 applications open year-round, $45 nonrefundable fee, reviewed weekly; baked goods category listed as full; page does not mention cottage food (email info@dallasfarmersmarket.org). Dec 8 recheck: 2027 applications open year-round, $45 fee; baked goods listed full; cottage food not mentioned.",
+   "nt": "Oct 30 recheck: organizer page says 2027 applications are open now; $45 nonrefundable fee due before review. Ask whether nut butter fits an open category (baked goods listed as full). Cottage food unconfirmed, so score is capped. Nov 5 recheck: 2027 applications open year-round, $45 nonrefundable fee, no deadline. Nov 6 recheck: page updated Oct 29; 2027 applications open year-round, $45 fee, bakery/beverage etc. listed full. Nov 13 recheck: 2027 applications open, $45 fee, no deadline; cottage food not mentioned. Nov 14 recheck: unchanged; $45 nonrefundable application fee, no deadline, 2027 apps open. Nov 15 recheck: unchanged; 2027 apps open, $45 fee, no deadline, cottage food not mentioned. Nov 18 recheck: application fee $45 nonrefundable; baked goods, beverages full but can reapply; spices/jams/preserves open; food handler card and liability insurance required after approval. Nov 19 recheck: 2027 applications open, $45 fee, no deadline; baked goods and beverages full; food handler card and insurance after approval; unchanged. Nov 21 recheck: 2027 applications open, $45, no deadline; unchanged. Nov 22 recheck: 2027 applications open year-round, $45 nonrefundable fee, reviewed weekly; jams, pickles, spices, hot sauce categories listed; baked goods full; nut butter category not named, email info@dallasfarmersmarket.org. Nov 25 recheck: unchanged (2027 applications open, $45, baked goods full). Nov 26 recheck: 2027 applications open year-round, $45 non-refundable fee, many categories full (baked goods, jewelry, candles); no deadline. Nov 27 recheck: 2027 applications open year-round, $45 nonrefundable fee, page silent on cottage food (contact market). Dec 1 recheck: unchanged (2027 apps open, $45, categories full, cottage food not stated). Dec 2 recheck: unchanged. Dec 3 recheck: unchanged. Dec 6 recheck: unchanged. Dec 7 recheck: 2027 applications open year-round, $45 nonrefundable fee, reviewed weekly; baked goods category listed as full; page does not mention cottage food (email info@dallasfarmersmarket.org). Dec 8 recheck: 2027 applications open year-round, $45 fee; baked goods listed full; cottage food not mentioned. Dec 9 recheck: 2027 applications open year-round, $45 fee, no deadline. Baked goods and beverages full; jams/jellies/preserves, hot sauce, pickles, spices accepting; cottage food not mentioned, so score stays capped.",
    "x": "Food handler card and general liability insurance are required after approval. Booth fees aren't public.",
    "rk": 38
   },
@@ -885,7 +885,7 @@
    "dn": "No deadline. Reservations open Mondays 8:30am by phone",
    "ap": "https://tradersvillage.com/grand-prairie/vendors/",
    "ct": "972-647-2331, dfwinfo@tradersvillage.com",
-   "nt": "The cheapest big-crowd option. Fees are from the standard weekend rate card; the Christmas-specific rate isn't confirmed. Ask whether a nut butter jar needs the food permission permit. Nov 1 recheck: rate card unchanged; reservations by phone only, Mon-Fri 8:30am.",
+   "nt": "The cheapest big-crowd option. Fees are from the standard weekend rate card; the Christmas-specific rate isn't confirmed. Ask whether a nut butter jar needs the food permission permit. Nov 1 recheck: rate card unchanged; reservations by phone only, Mon-Fri 8:30am. Dec 9 recheck: vendor page fetch failed (redirect); no change confirmed.",
    "x": "No tables or chairs. Texas sales tax permit required. Food and drink need a Traders Village permission permit. Corner spaces cost more."
   },
   {
@@ -1026,7 +1026,7 @@
    "dn": "Year-round, no deadline listed",
    "ap": "https://cityofmesquite.com/4088/Special-Event-Food-Vendor-Registration",
    "ct": "Mesquite Parks and Recreation, 972-216-6424",
-   "nt": "City food-vendor page (Oct 23) lists Christmas in the Park Dec 5 and 6, applications taken year-round, vendor fee amount not stated, invitation depends on setup and menu. Registration does not guarantee a spot. Food roster only; artisan application unknown. Nov 18 recheck: Christmas in the Park Dec 5-6; city accepts applications Jan-Dec, no fee posted, call 972-216-6424; registering does not guarantee a spot. Nov 22 recheck: Christmas in the Park Dec 5-6 unchanged; no fee posted. Dec 2 recheck: Dec 5-6 unchanged; applications Jan-Dec, no fee posted. Dec 6 recheck: applications accepted Jan-Dec annually, fee not listed, no deadline. Dec 8 recheck: Christmas in the Park Dec 5-6 listed; applications Jan-Dec, fee amount not listed, no deadline.",
+   "nt": "City food-vendor page (Oct 23) lists Christmas in the Park Dec 5 and 6, applications taken year-round, vendor fee amount not stated, invitation depends on setup and menu. Registration does not guarantee a spot. Food roster only; artisan application unknown. Nov 18 recheck: Christmas in the Park Dec 5-6; city accepts applications Jan-Dec, no fee posted, call 972-216-6424; registering does not guarantee a spot. Nov 22 recheck: Christmas in the Park Dec 5-6 unchanged; no fee posted. Dec 2 recheck: Dec 5-6 unchanged; applications Jan-Dec, no fee posted. Dec 6 recheck: applications accepted Jan-Dec annually, fee not listed, no deadline. Dec 8 recheck: Christmas in the Park Dec 5-6 listed; applications Jan-Dec, fee amount not listed, no deadline. Dec 9 recheck: Dec 5-6 event; applications Jan-Dec, no fee posted, no guarantee of a spot.",
    "x": "The city page covers a food-vendor roster only; the artisan application is unknown. The page doesn't name the year."
   },
   {
@@ -1090,7 +1090,7 @@
    "dn": "Unknown",
    "ap": "https://www.eventbrite.com/e/arlington-indoor-holiday-vendor-market-tickets-1999005958634",
    "ct": "Eventbrite page",
-   "nt": "Low information. Dec 8 recheck: Eventbrite lists Sun Dec 13, 11am-4pm at Nehemiah Coffee Co., 505 E Lamar Blvd Ste K100, Arlington; no fee posted; vendors apply via Google Form or marynathappilyevercrafty@gmail.com.",
+   "nt": "Low information. Dec 8 recheck: Eventbrite lists Sun Dec 13, 11am-4pm at Nehemiah Coffee Co., 505 E Lamar Blvd Ste K100, Arlington; no fee posted; vendors apply via Google Form or marynathappilyevercrafty@gmail.com. Dec 9 recheck: Eventbrite unchanged (Sun Dec 13, 11am-4pm, Nehemiah Coffee Co.); no fee posted.",
    "x": "Details are on Eventbrite only."
   },
   {
@@ -1112,7 +1112,7 @@
    "dn": "No deadline listed",
    "ap": "https://www.zeffy.com/en-US/ticketing/become-a-vendor-for-desoto-vantage-day--2026",
    "ct": "Not listed",
-   "nt": "Four miles from home, but a weeknight date with no hours or food rules posted.",
+   "nt": "Four miles from home, but a weeknight date with no hours or food rules posted. Dec 9 recheck: Zeffy page fetch returned no usable content; unchanged.",
    "x": "Part of the fee funds a scholarship. Organized by the Denise Valentine Foundation."
   },
   {
